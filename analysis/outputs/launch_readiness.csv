@@ -1,0 +1,9 @@
+initiative_id,initiative,legal_state,tracking_state,partner_state,data_quality_state,readiness_score,blocker,next_gate
+INIT02,Deposit rate comparison refresh,yellow,yellow,red,yellow,49,Event taxonomy,Resolve launch gate
+INIT07,Organic journey expansion,yellow,red,green,green,69,Claims review,Resolve launch gate
+INIT06,Regulated copy component library,green,yellow,red,green,69,Partner feed coverage,Resolve launch gate
+INIT03,Partner capacity aware routing,yellow,yellow,green,yellow,70,Launch checklist,Resolve launch gate
+INIT01,Eligibility confidence tiles,red,green,green,green,79,Event taxonomy,Resolve launch gate
+INIT08,Reactivation offer digest,yellow,green,green,yellow,80,None,Resolve launch gate
+INIT05,Click out handoff checklist,yellow,green,yellow,green,80,None,Resolve launch gate
+INIT04,Saved product shortlist,green,green,yellow,green,90,None,Ship candidate

@@ -1,17 +1,35 @@
--- Priority queue foundation
+-- Segment priority review
 select
-  entity_id,
-  avg(risk_score) as avg_risk_score,
-  avg(quality_score) as avg_quality_score,
-  sum(value_pool) as value_pool
-from daily_metrics
-group by 1
-order by avg_risk_score desc;
+  segment_id,
+  product_line,
+  traffic_source,
+  audience_segment,
+  priority_score,
+  estimated_margin_upside,
+  next_move
+from segment_priority_queue
+order by priority_score desc
+limit 10;
 
--- Action readiness
+-- Roadmap initiatives ready for business review
 select
-  action_type,
-  avg(expected_lift_pct) as expected_lift,
-  avg(effort_hours) as effort_hours
-from recommended_actions
-group by 1;
+  initiative_id,
+  initiative,
+  theme,
+  priority_score,
+  success_metric,
+  decision
+from roadmap_priority_queue
+where priority_score >= 55
+order by priority_score desc;
+
+-- Launch gate blockers
+select
+  initiative_id,
+  initiative,
+  readiness_score,
+  blocker,
+  next_gate
+from launch_readiness
+where readiness_score < 76
+order by readiness_score asc;

@@ -1,0 +1,49 @@
+segment_id,product_line,traffic_source,audience_segment,journey_stage,monthly_visits_base,baseline_ctr,baseline_application_start,approval_confidence,paid_pressure,payout_factor,partner_depth,compliance_sensitivity,primary_owner
+SEG001,Credit cards,Organic SEO,Prime rewards optimizer,Compare,35442,0.1223,0.3272,0.806,0.33,0.554,3,high,Consumer PM
+SEG002,Credit cards,Organic SEO,Balance transfer seeker,Offer detail,15617,0.1675,0.4553,0.761,0.33,0.752,10,medium,Partner PM
+SEG003,Credit cards,Organic SEO,Thin file builder,Eligibility,43390,0.1376,0.4187,0.572,0.33,0.646,6,high,Partner PM
+SEG004,Credit cards,Organic SEO,Small business owner,Revisit,35229,0.1779,0.3498,0.598,0.33,0.648,11,high,Growth PM
+SEG005,Credit cards,Organic SEO,Emergency cash planner,Offer detail,42378,0.1416,0.2869,0.569,0.33,0.76,8,high,Consumer PM
+SEG006,Credit cards,Paid search,Prime rewards optimizer,Offer detail,30342,0.1591,0.2895,0.92,0.78,0.674,9,high,Partner PM
+SEG007,Credit cards,Paid search,Balance transfer seeker,Eligibility,36745,0.1714,0.3427,0.704,0.78,0.584,10,medium,Marketplace PM
+SEG008,Credit cards,Paid search,Thin file builder,Revisit,72902,0.1841,0.3859,0.527,0.78,0.642,9,high,Marketplace PM
+SEG009,Credit cards,Paid search,Small business owner,Offer detail,31785,0.1166,0.375,0.537,0.78,0.575,4,high,Partner PM
+SEG010,Credit cards,Paid search,Emergency cash planner,Offer detail,31713,0.1214,0.4388,0.503,0.78,0.73,5,high,Partner PM
+SEG011,Credit cards,Marketplace partner,Prime rewards optimizer,Click out,28341,0.1432,0.3738,0.847,0.46,0.58,11,high,Partner PM
+SEG012,Credit cards,Marketplace partner,Balance transfer seeker,Eligibility,22123,0.1734,0.3804,0.592,0.46,0.636,5,medium,Partner PM
+SEG013,Credit cards,Marketplace partner,Thin file builder,Compare,34082,0.1478,0.4509,0.567,0.46,0.6,10,high,Consumer PM
+SEG014,Credit cards,Marketplace partner,Small business owner,Compare,11982,0.1386,0.466,0.63,0.46,0.663,7,high,Growth PM
+SEG015,Credit cards,Marketplace partner,Emergency cash planner,Eligibility,50696,0.1487,0.3189,0.586,0.46,0.593,4,high,Consumer PM
+SEG016,Credit cards,Email reactivation,Prime rewards optimizer,Revisit,49797,0.1698,0.4334,0.915,0.21,0.714,9,high,Consumer PM
+SEG017,Credit cards,Email reactivation,Balance transfer seeker,Offer detail,30342,0.1156,0.28,0.635,0.21,0.657,6,medium,Growth PM
+SEG018,Credit cards,Email reactivation,Thin file builder,Click out,17945,0.1232,0.4579,0.569,0.21,0.71,10,high,Partner PM
+SEG019,Credit cards,Email reactivation,Small business owner,Offer detail,23540,0.1823,0.4451,0.65,0.21,0.682,11,high,Growth PM
+SEG020,Credit cards,Email reactivation,Emergency cash planner,Eligibility,12540,0.1583,0.4678,0.531,0.21,0.685,9,high,Consumer PM
+SEG021,Credit cards,Mobile app,Prime rewards optimizer,Click out,47332,0.1839,0.387,0.764,0.18,0.737,10,high,Marketplace PM
+SEG022,Credit cards,Mobile app,Balance transfer seeker,Eligibility,25626,0.1797,0.4108,0.732,0.18,0.604,3,medium,Marketplace PM
+SEG023,Credit cards,Mobile app,Thin file builder,Eligibility,18739,0.1723,0.391,0.518,0.18,0.731,4,high,Partner PM
+SEG024,Credit cards,Mobile app,Small business owner,Eligibility,17158,0.1745,0.314,0.65,0.18,0.693,11,high,Growth PM
+SEG025,Credit cards,Mobile app,Emergency cash planner,Compare,12401,0.1792,0.3596,0.474,0.18,0.684,4,high,Consumer PM
+SEG026,Credit cards,Rate table,Prime rewards optimizer,Click out,68875,0.1837,0.3811,0.815,0.27,0.532,5,high,Partner PM
+SEG027,Credit cards,Rate table,Balance transfer seeker,Revisit,14778,0.1799,0.3354,0.591,0.27,0.712,3,medium,Partner PM
+SEG028,Credit cards,Rate table,Thin file builder,Offer detail,43177,0.1337,0.3485,0.521,0.27,0.698,9,high,Marketplace PM
+SEG029,Credit cards,Rate table,Small business owner,Click out,9632,0.1552,0.3889,0.545,0.27,0.569,8,high,Consumer PM
+SEG030,Credit cards,Rate table,Emergency cash planner,Click out,25811,0.1538,0.3194,0.561,0.27,0.541,4,high,Consumer PM
+SEG031,Deposit accounts,Organic SEO,Prime rewards optimizer,Eligibility,45864,0.119,0.3361,0.754,0.33,0.566,9,high,Marketplace PM
+SEG032,Deposit accounts,Organic SEO,High yield rate shopper,Eligibility,13714,0.0814,0.2115,0.753,0.33,0.533,9,medium,Consumer PM
+SEG033,Deposit accounts,Organic SEO,Small business owner,Offer detail,27782,0.0815,0.3151,0.547,0.33,0.499,3,high,Partner PM
+SEG034,Deposit accounts,Paid search,Prime rewards optimizer,Click out,77813,0.0856,0.3367,0.92,0.78,0.547,6,high,Consumer PM
+SEG035,Deposit accounts,Paid search,High yield rate shopper,Click out,57132,0.093,0.3212,0.781,0.78,0.449,10,medium,Consumer PM
+SEG036,Deposit accounts,Paid search,Small business owner,Click out,56436,0.1171,0.2557,0.568,0.78,0.522,7,high,Partner PM
+SEG037,Deposit accounts,Marketplace partner,Prime rewards optimizer,Click out,63838,0.0871,0.354,0.715,0.46,0.408,4,high,Consumer PM
+SEG038,Deposit accounts,Marketplace partner,High yield rate shopper,Offer detail,22488,0.1079,0.3111,0.74,0.46,0.559,8,medium,Marketplace PM
+SEG039,Deposit accounts,Marketplace partner,Small business owner,Eligibility,32430,0.0915,0.3336,0.604,0.46,0.462,6,high,Partner PM
+SEG040,Deposit accounts,Email reactivation,Prime rewards optimizer,Compare,35521,0.1081,0.2804,0.824,0.21,0.523,6,high,Consumer PM
+SEG041,Deposit accounts,Email reactivation,High yield rate shopper,Revisit,25012,0.1021,0.2736,0.789,0.21,0.434,9,medium,Consumer PM
+SEG042,Deposit accounts,Email reactivation,Small business owner,Revisit,13319,0.091,0.2736,0.545,0.21,0.414,5,high,Marketplace PM
+SEG043,Deposit accounts,Mobile app,Prime rewards optimizer,Compare,38240,0.1105,0.2354,0.845,0.18,0.454,3,high,Growth PM
+SEG044,Deposit accounts,Mobile app,High yield rate shopper,Compare,28388,0.0932,0.2945,0.626,0.18,0.563,7,medium,Marketplace PM
+SEG045,Deposit accounts,Mobile app,Small business owner,Eligibility,6978,0.098,0.2503,0.554,0.18,0.466,5,high,Growth PM
+SEG046,Deposit accounts,Rate table,Prime rewards optimizer,Eligibility,15154,0.1139,0.2739,0.744,0.27,0.417,5,high,Marketplace PM
+SEG047,Deposit accounts,Rate table,High yield rate shopper,Compare,11890,0.0979,0.3006,0.716,0.27,0.52,5,medium,Marketplace PM
+SEG048,Deposit accounts,Rate table,Small business owner,Click out,28064,0.0828,0.2287,0.601,0.27,0.518,5,high,Growth PM

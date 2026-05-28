@@ -1,0 +1,49 @@
+segment_id,product_line,traffic_source,audience_segment,visits,clickouts,application_starts,click_through_rate,application_start_rate,partner_coverage,zero_result_rate,lead_quality_score,revenue,variable_marketing_margin,margin_rate,estimated_margin_upside,priority_score,next_move,primary_owner
+SEG009,Credit cards,Paid search,Small business owner,90852,10916,4002,0.1202,0.3666,0.8086,0.1173,61.8,84705.38,-28202.76,-0.333,4422.21,26.9,Shift traffic mix,Partner PM
+SEG033,Deposit accounts,Organic SEO,Small business owner,79726,7015,2176,0.088,0.3102,0.7408,0.1465,58.5,16292.0,-34551.39,-2.1208,333.66,26.5,Shift traffic mix,Partner PM
+SEG001,Credit cards,Organic SEO,Prime rewards optimizer,99697,13941,4818,0.1398,0.3456,0.7778,0.1287,76.4,108521.56,45372.84,0.4181,4921.12,24.8,Improve offer match,Consumer PM
+SEG048,Deposit accounts,Rate table,Small business owner,78407,7126,1614,0.0909,0.2265,0.819,0.1034,65.2,17136.21,-24683.5,-1.4404,241.48,24.8,Rewrite click out handoff,Growth PM
+SEG025,Credit cards,Mobile app,Emergency cash planner,35236,6537,2194,0.1855,0.3356,0.8119,0.1053,60.1,61860.26,46684.14,0.7547,0.0,23.9,Tighten eligibility cues,Consumer PM
+SEG043,Deposit accounts,Mobile app,Prime rewards optimizer,104485,13355,3388,0.1278,0.2537,0.7592,0.1285,77.3,28929.13,-13570.23,-0.4691,0.0,23.6,Rewrite click out handoff,Growth PM
+SEG030,Credit cards,Rate table,Emergency cash planner,71881,12123,3831,0.1687,0.316,0.8267,0.094,63.5,90888.62,49798.22,0.5479,0.0,23.3,Rewrite click out handoff,Consumer PM
+SEG015,Credit cards,Marketplace partner,Emergency cash planner,146113,23389,7336,0.1601,0.3137,0.8191,0.0928,66.0,184711.56,66316.59,0.359,0.0,23.2,Rewrite click out handoff,Consumer PM
+SEG010,Credit cards,Paid search,Emergency cash planner,86812,10959,4778,0.1262,0.436,0.8595,0.0871,62.3,108743.36,-3290.08,-0.0303,4459.63,22.7,Shift traffic mix,Partner PM
+SEG027,Credit cards,Rate table,Balance transfer seeker,41331,8186,2703,0.1981,0.3302,0.7796,0.1329,63.5,82136.87,59765.78,0.7276,0.0,22.6,Tighten eligibility cues,Partner PM
+SEG042,Deposit accounts,Email reactivation,Small business owner,38326,3732,1007,0.0974,0.2698,0.8278,0.0976,63.5,7143.45,-10944.64,-1.5321,8.25,22.1,Shift traffic mix,Marketplace PM
+SEG046,Deposit accounts,Rate table,Prime rewards optimizer,43634,5662,1589,0.1298,0.2806,0.7946,0.1221,73.6,11223.52,-12643.55,-1.1265,0.0,21.9,Shift traffic mix,Marketplace PM
+SEG045,Deposit accounts,Mobile app,Small business owner,19856,2109,505,0.1062,0.2394,0.8614,0.0654,65.3,4691.59,-3882.0,-0.8274,0.0,20.8,Rewrite click out handoff,Growth PM
+SEG023,Credit cards,Mobile app,Thin file builder,50618,9489,3692,0.1875,0.3891,0.8227,0.0868,61.9,95331.61,73137.62,0.7672,0.0,20.3,Tighten eligibility cues,Partner PM
+SEG022,Credit cards,Mobile app,Balance transfer seeker,73334,15573,6505,0.2124,0.4177,0.7616,0.1405,70.8,131851.39,100640.59,0.7633,0.0,19.7,Improve offer match,Marketplace PM
+SEG017,Credit cards,Email reactivation,Balance transfer seeker,83125,10901,3144,0.1311,0.2884,0.9166,0.0474,72.3,95793.16,57347.86,0.5987,10434.12,19.4,Rewrite click out handoff,Growth PM
+SEG037,Deposit accounts,Marketplace partner,Prime rewards optimizer,175198,16698,5951,0.0953,0.3564,0.814,0.094,72.7,32198.22,-111478.71,-3.4623,163.62,19.3,Shift traffic mix,Consumer PM
+SEG039,Deposit accounts,Marketplace partner,Small business owner,85522,8803,3032,0.1029,0.3444,0.8602,0.0791,69.2,19407.73,-51527.07,-2.655,0.0,17.8,Shift traffic mix,Partner PM
+SEG036,Deposit accounts,Paid search,Small business owner,169022,20924,5215,0.1238,0.2492,0.9221,0.0436,68.5,49929.73,-163374.84,-3.2721,0.0,17.4,Rewrite click out handoff,Partner PM
+SEG026,Credit cards,Rate table,Prime rewards optimizer,195956,42889,16846,0.2189,0.3928,0.8612,0.075,79.8,314113.13,199851.54,0.6362,0.0,15.9,Improve offer match,Partner PM
+SEG040,Deposit accounts,Email reactivation,Prime rewards optimizer,99189,12519,3830,0.1262,0.3059,0.8654,0.0732,80.8,32271.49,-13039.68,-0.4041,0.0,15.8,Shift traffic mix,Consumer PM
+SEG005,Credit cards,Organic SEO,Emergency cash planner,119811,18485,5355,0.1543,0.2897,0.9838,0.0103,72.9,193902.95,118931.88,0.6134,551.42,15.5,Rewrite click out handoff,Consumer PM
+SEG047,Deposit accounts,Rate table,High yield rate shopper,33654,3795,1195,0.1128,0.3149,0.8352,0.0863,73.3,9392.57,-9664.91,-1.029,0.0,15.1,Shift traffic mix,Marketplace PM
+SEG003,Credit cards,Organic SEO,Thin file builder,121505,18618,8086,0.1532,0.4343,0.925,0.0394,69.5,158392.48,78997.24,0.4987,913.42,14.7,Improve offer match,Partner PM
+SEG012,Credit cards,Marketplace partner,Balance transfer seeker,60804,12092,4661,0.1989,0.3855,0.8764,0.0723,68.4,104839.45,55061.51,0.5252,0.0,14.5,Improve offer match,Partner PM
+SEG028,Credit cards,Rate table,Thin file builder,119878,17779,6208,0.1483,0.3492,0.988,0.009,70.2,170494.6,103845.91,0.6091,4684.95,14.4,Improve offer match,Marketplace PM
+SEG018,Credit cards,Email reactivation,Thin file builder,50646,6634,3093,0.131,0.4662,0.99,0.008,72.9,64642.38,39223.31,0.6068,7190.33,14.1,Improve offer match,Partner PM
+SEG014,Credit cards,Marketplace partner,Small business owner,32841,4963,2351,0.1511,0.4737,0.9371,0.0372,73.8,45421.03,17938.08,0.3949,460.31,13.8,Improve offer match,Growth PM
+SEG034,Deposit accounts,Paid search,Prime rewards optimizer,225371,22585,8209,0.1002,0.3635,0.8799,0.0648,87.9,57998.8,-236146.19,-4.0716,0.0,13.7,Shift traffic mix,Consumer PM
+SEG024,Credit cards,Mobile app,Small business owner,47032,9306,2934,0.1979,0.3153,0.99,0.008,77.2,88720.21,69033.84,0.7781,0.0,13.4,Rewrite click out handoff,Growth PM
+SEG004,Credit cards,Organic SEO,Small business owner,97875,19478,7062,0.199,0.3626,0.99,0.008,73.8,165881.75,104595.19,0.6305,0.0,11.9,Improve offer match,Growth PM
+SEG029,Credit cards,Rate table,Small business owner,26708,4519,1780,0.1692,0.3939,0.9754,0.0143,70.5,34221.42,19104.26,0.5583,0.0,11.9,Improve offer match,Consumer PM
+SEG020,Credit cards,Email reactivation,Emergency cash planner,33922,5853,2734,0.1725,0.4671,0.9899,0.008,69.8,54612.5,38611.75,0.707,0.0,11.4,Improve offer match,Consumer PM
+SEG008,Credit cards,Paid search,Thin file builder,201708,40405,15896,0.2003,0.3934,0.9895,0.008,70.9,365642.0,114042.21,0.3119,0.0,11.3,Improve offer match,Marketplace PM
+SEG013,Credit cards,Marketplace partner,Thin file builder,95029,14832,6853,0.1561,0.462,0.99,0.008,70.4,121741.45,42917.57,0.3525,0.0,11.3,Improve offer match,Consumer PM
+SEG006,Credit cards,Paid search,Prime rewards optimizer,82388,16096,5279,0.1954,0.328,0.986,0.009,93.4,148089.57,46459.15,0.3137,0.0,10.4,Improve offer match,Partner PM
+SEG032,Deposit accounts,Organic SEO,High yield rate shopper,38779,3800,861,0.098,0.2266,0.9802,0.0123,82.0,9697.91,-15594.94,-1.6081,0.16,10.4,Rewrite click out handoff,Consumer PM
+SEG019,Credit cards,Email reactivation,Small business owner,66534,13261,6130,0.1993,0.4623,0.99,0.008,77.5,124324.46,92311.74,0.7425,0.0,10.2,Improve offer match,Growth PM
+SEG031,Deposit accounts,Organic SEO,Prime rewards optimizer,121686,16700,5992,0.1372,0.3588,0.9821,0.0113,81.6,45529.82,-33346.71,-0.7324,0.0,9.9,Shift traffic mix,Marketplace PM
+SEG021,Credit cards,Mobile app,Prime rewards optimizer,131143,28099,10918,0.2143,0.3886,0.99,0.008,81.9,285797.86,231509.35,0.81,0.0,9.6,Improve offer match,Marketplace PM
+SEG044,Deposit accounts,Mobile app,High yield rate shopper,80288,8751,2683,0.109,0.3066,0.9645,0.0179,74.7,24042.25,-10391.61,-0.4322,0.0,8.9,Shift traffic mix,Marketplace PM
+SEG011,Credit cards,Marketplace partner,Prime rewards optimizer,78138,13666,5740,0.1749,0.42,0.99,0.008,87.8,109246.48,44015.11,0.4029,0.0,8.6,Improve offer match,Partner PM
+SEG007,Credit cards,Paid search,Balance transfer seeker,100839,20735,7393,0.2056,0.3565,0.99,0.008,79.6,163007.94,40264.64,0.247,0.0,8.3,Shift traffic mix,Marketplace PM
+SEG016,Credit cards,Email reactivation,Prime rewards optimizer,141813,29323,13990,0.2068,0.4771,0.99,0.008,92.3,283531.04,214823.22,0.7577,0.0,7.8,Improve offer match,Consumer PM
+SEG038,Deposit accounts,Marketplace partner,High yield rate shopper,62670,8481,2764,0.1353,0.3259,0.97,0.019,80.5,23566.47,-27203.06,-1.1543,0.0,7.7,Shift traffic mix,Marketplace PM
+SEG041,Deposit accounts,Email reactivation,High yield rate shopper,69774,8438,2495,0.1209,0.2957,0.9884,0.0082,84.9,18117.43,-15000.31,-0.8279,0.0,6.7,Shift traffic mix,Consumer PM
+SEG002,Credit cards,Organic SEO,Balance transfer seeker,43817,8553,4137,0.1952,0.4837,0.99,0.008,82.5,89174.82,61113.01,0.6853,0.0,6.4,Improve offer match,Partner PM
+SEG035,Deposit accounts,Paid search,High yield rate shopper,152842,17049,5742,0.1115,0.3368,0.9892,0.0083,84.2,36608.56,-157428.52,-4.3003,0.0,6.2,Shift traffic mix,Consumer PM

@@ -1,0 +1,9 @@
+experiment_id,initiative_id,initiative,hypothesis,primary_metric,expected_lift_pct,minimum_sample_size,compliance_review_days,risk_level,owner,status,experiment_score
+EXP04,INIT03,Partner capacity aware routing,Compliance-ready copy modules will shorten launch cycle time.,zero result rate,10.5,43058,16,medium,Analytics,queued,66.9
+EXP05,INIT06,Regulated copy component library,Personalized revisit prompts will improve return sessions from high-intent shoppers.,variable marketing margin,10.8,31768,12,medium,Design,queued,61.9
+EXP01,INIT04,Saved product shortlist,Clearer fit language will improve click confidence without lowering lead quality.,application start rate,7.4,51485,7,medium,Design,in design,58.3
+EXP08,INIT01,Eligibility confidence tiles,Partner-aware ranking will reduce zero-result sessions and protect margin.,variable marketing margin,9.7,44860,17,low,Marketing,needs event spec,55.1
+EXP07,INIT05,Click out handoff checklist,Clearer fit language will improve click confidence without lowering lead quality.,zero result rate,4.8,81073,9,low,Design,queued,46.6
+EXP03,INIT07,Organic journey expansion,A lighter comparison step will increase application starts from click out traffic.,application start rate,8.6,93592,18,medium,Analytics,ready for review,45.1
+EXP06,INIT08,Reactivation offer digest,Fresh rate and fee cues will increase deposit account click outs.,application start rate,3.8,25585,13,medium,Marketing,in design,37.8
+EXP02,INIT02,Deposit rate comparison refresh,Partner-aware ranking will reduce zero-result sessions and protect margin.,application start rate,2.7,83043,7,medium,Product,in design,25.6

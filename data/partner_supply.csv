@@ -1,0 +1,10 @@
+partner_id,product_line,offer_family,economics_model,average_payout,fill_rate,capacity_index,compliance_status,partner_priority
+P001,Credit cards,Cash back cards,CPC,9.85,0.822,0.692,approved,core
+P002,Credit cards,Travel rewards cards,CPA,15.87,0.812,0.645,approved with conditions,growth
+P003,Credit cards,Balance transfer cards,CPA,14.64,0.836,0.931,approved,growth
+P004,Credit cards,Credit builder cards,hybrid bounty,8.53,0.938,0.71,approved,watch
+P005,Credit cards,Small business cards,CPC,19.44,0.762,0.741,approved,watch
+P006,Deposit accounts,High yield savings,CPC,4.18,0.771,0.546,approved with conditions,watch
+P007,Deposit accounts,Checking bonus,hybrid bounty,5.24,0.89,0.971,approved,watch
+P008,Deposit accounts,Certificate of deposit,hybrid bounty,3.43,0.698,0.814,approved,watch
+P009,Deposit accounts,Cash management account,CPA,6.08,0.872,0.716,copy review needed,core

@@ -1,0 +1,9 @@
+initiative_id,initiative,theme,problem_statement,primary_segment,product_line,customer_value,business_impact,confidence,effort,compliance_complexity,engineering_dependency,priority_score,success_metric,decision
+INIT04,Saved product shortlist,Retention,Let shoppers save and compare credit card or deposit offers,SEG048,Deposit accounts,89,98,87,31,49,front-end,67.9,application start rate,Build next
+INIT02,Deposit rate comparison refresh,Engagement,Improve rate table freshness and partner offer clarity,SEG033,Deposit accounts,95,93,64,58,61,partner API,59.5,application start rate,Build next
+INIT07,Organic journey expansion,Acquisition,Add educational entry points for high-intent organic sessions,SEG030,Credit cards,93,93,54,54,44,analytics,58.6,application start rate,Build next
+INIT03,Partner capacity aware routing,Platform,Throttle click out surfaces when partner coverage drops,SEG001,Credit cards,65,90,89,35,62,front-end,57.5,zero result rate,Build next
+INIT06,Regulated copy component library,Compliance,"Standardize claims, fee language, and review-ready modules",SEG043,Deposit accounts,87,86,60,47,50,design system,56.2,variable marketing margin,Build next
+INIT08,Reactivation offer digest,Retention,Send personalized revisit prompts for warm shoppers,SEG015,Credit cards,79,64,91,24,43,analytics,55.2,application start rate,Build next
+INIT05,Click out handoff checklist,Conversion,Reduce drop-off with lightweight handoff context,SEG025,Credit cards,70,66,92,51,33,data platform,50.7,zero result rate,Discovery
+INIT01,Eligibility confidence tiles,Acquisition,Show clearer approval and fit signals before click out,SEG009,Credit cards,81,64,59,49,18,analytics,48.2,variable marketing margin,Discovery

@@ -1,0 +1,15 @@
+{
+  "seed": 70427,
+  "segment_count": 48,
+  "weekly_rows": 576,
+  "total_visits": 4305815,
+  "total_clickouts": 655142,
+  "portfolio_ctr": 0.1522,
+  "average_application_start_rate": 0.3543,
+  "average_partner_coverage": 0.9052,
+  "variable_marketing_margin": 1255749.45,
+  "top_8_estimated_margin_upside": 9918.47,
+  "top_initiative": "Saved product shortlist",
+  "top_experiment": "EXP04",
+  "launch_gates_blocked": 4
+}

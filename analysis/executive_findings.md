@@ -2,14 +2,16 @@
 
 ## What I analyzed
 
-I joined 5,040 daily metric rows, 760 source events, and 220 action candidates for consumer finance marketplace growth, click-out journeys, and regulated product optimization.
+I generated a deterministic synthetic operating model for a consumer financial services marketplace across credit card and deposit account journeys. The data connects traffic source, audience intent, partner coverage, click-out economics, roadmap priority, experiment readiness, and launch governance.
 
 ## Findings
 
-- The highest-priority financial journey is FIN008 with a priority score of 94.31.
-- The top queue combines 50.7 average risk with 80.9 quality score and $794,822 estimated impact.
-- The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
+- The highest-priority journey is SEG009, a credit cards segment reached through paid search.
+- The top journey has 12.0% click-through rate, 36.7% application-start rate, and $4,422 estimated twelve-week margin upside.
+- The leading roadmap initiative is Saved product shortlist, with a weighted priority score of 67.9.
+- The strongest experiment candidate is EXP04, focused on zero result rate, with 10.5% expected lift.
+- 4 initiatives need launch gate resolution before they should move to build or release.
 
 ## Recommendation
 
-Prioritize the top queue before scaling more dashboards. The project should help leaders decide which financial journey risks need action, validation, or monitoring.
+Use the product priority queue to align business, product, analytics, marketing, engineering, and compliance leaders around a small number of measurable journey improvements. The artifact is intentionally transparent so every score can be challenged and tuned in a product review.
